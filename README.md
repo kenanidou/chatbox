@@ -1,4 +1,4 @@
-# Claude Chatbox 🤖
+# Claude Chatbox 
 
 Απλό chatbox που επικοινωνεί με το Claude API μέσω Flask backend.
 
